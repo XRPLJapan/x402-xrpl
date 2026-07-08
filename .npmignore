@@ -1,0 +1,38 @@
+# Source & tests (dist/ only is published via package.json "files")
+src/
+test/
+examples/
+
+# Dev tooling & config
+scripts/
+docs/
+coverage/
+.eslintrc*
+eslint.config.js
+.prettierrc
+tsconfig*.json
+tsup.config.ts
+vitest*.config.ts
+compose.yaml
+
+# Dependencies & lockfiles
+node_modules/
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+# Env & secrets
+.env*
+
+# Build cache (dist/ itself is whitelisted in package.json)
+*.tsbuildinfo
+
+# VCS & editor
+.git/
+.github/
+.vscode/
+.claude/
+
+# Logs & OS
+*.log
+.DS_Store

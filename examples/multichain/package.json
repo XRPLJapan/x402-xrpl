@@ -1,0 +1,32 @@
+{
+  "name": "x402-xrpl-example-multichain",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "setup": "tsx src/setup.ts",
+    "facilitator": "tsx src/facilitator.ts",
+    "server": "tsx src/server.ts",
+    "client": "tsx src/client.ts",
+    "smoke": "tsx src/smoke.ts"
+  },
+  "dependencies": {
+    "@x402/core": "^2.17.0",
+    "@x402/evm": "^2.17.0",
+    "@x402/express": "^2.17.0",
+    "@x402/fetch": "^2.17.0",
+    "@xrpljapan/x402-xrpl": "file:../..",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "viem": "^2.48.11",
+    "xrpl": "^5.0.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

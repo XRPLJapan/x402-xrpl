@@ -1,0 +1,8 @@
+# Local deterministic XRPL for e2e tests: rippled in standalone mode.
+# Usage: docker compose up -d && RUN_XRPL_STANDALONE=1 pnpm test:integration
+services:
+  rippled:
+    image: xrpllabsofficial/xrpld:latest
+    command: ["-a", "--start"]
+    ports:
+      - "6006:6006" # admin WebSocket
